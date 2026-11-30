@@ -1,0 +1,409 @@
+
+{
+  "version": 2,
+  "mode": "solo",
+  "maps": [
+    {
+      "id": "urban_cross",
+      "name": "Урбанистический кросс",
+      "aliases": ["УРБАНИСТИЧЕСКИЙ КРОСС", "SKYLINE STUMBLE"],
+      "category": "COURSE"
+    },
+    {
+      "id": "slippery_brawl",
+      "name": "Склизкие бои",
+      "aliases": ["СКЛИЗКИЕ БОИ", "СКЛИЗКИЕБОЙ", "СКОЛЬЗКИЕ БОИ", "SLIME CLIMB"],
+      "category": "COURSE"
+    },
+    {
+      "id": "snowy_peak",
+      "name": "Снежный пик",
+      "aliases": ["СНЕЖНЫЙ ПИК", "FREEZY PEAK"],
+      "category": "COURSE"
+    },
+    {
+      "id": "big_fans",
+      "name": "Big Fans",
+      "aliases": ["BIG FANS", "БОЛЬШОЙ ВЕНТИЛЯТОР"],
+      "category": "COURSE"
+    },
+    {
+      "id": "block_party",
+      "name": "Block Party",
+      "aliases": ["BLOCK PARTY", "ТЕСНАЯ ВЕЧЕРИНКА"],
+      "category": "SURVIVAL"
+    },
+    {
+      "id": "dizzy_heights",
+      "name": "Dizzy Heights",
+      "aliases": ["DIZZY HEIGHTS", "ГОЛОВОКРУЖИТЕЛЬНАЯ ВЫСОТА"],
+      "category": "COURSE"
+    },
+    {
+      "id": "door_dash",
+      "name": "Door Dash",
+      "aliases": ["DOOR DASH", "ЛОМАЯ ДВЕРИ"],
+      "category": "COURSE"
+    },
+    {
+      "id": "fall_mountain",
+      "name": "Fall Mountain",
+      "aliases": ["FALL MOUNTAIN", "ПОКОРЕНИЕ ВЕРШИНЫ"],
+      "category": "FINAL"
+    },
+    {
+      "id": "fruit_chute",
+      "name": "Fruit Chute",
+      "aliases": ["FRUIT CHUTE", "МАСТЕРА УВОРОТОВ"],
+      "category": "COURSE"
+    },
+    {
+      "id": "gate_crash",
+      "name": "Gate Crash",
+      "aliases": ["GATE CRASH"],
+      "category": "COURSE"
+    },
+    {
+      "id": "hex_a_gone",
+      "name": "Hex-A-Gone",
+      "aliases": ["HEX A GONE", "HEXAGONE", "ХРУПКИЙ ПОЛ"],
+      "category": "FINAL"
+    },
+    {
+      "id": "hit_parade",
+      "name": "Hit Parade",
+      "aliases": ["HIT PARADE", "ХИТ ПАРАД", "ХИТ-ПАРАД"],
+      "category": "COURSE"
+    },
+    {
+      "id": "jump_club",
+      "name": "Jump Club",
+      "aliases": ["JUMP CLUB", "КЛУБ ПРЫГУНОВ"],
+      "category": "SURVIVAL"
+    },
+    {
+      "id": "jump_showdown",
+      "name": "Jump Showdown",
+      "aliases": ["JUMP SHOWDOWN", "ПОСЛЕДНИЙ ПРЫЖОК"],
+      "category": "FINAL"
+    },
+    {
+      "id": "perfect_match",
+      "name": "Perfect Match",
+      "aliases": ["PERFECT MATCH", "ИДЕАЛЬНОЕ СОВПАДЕНИЕ"],
+      "category": "LOGIC"
+    },
+    {
+      "id": "roll_out",
+      "name": "Roll Out",
+      "aliases": ["ROLL OUT", "ДУШЕВНОЕ РАВНОВЕСИЕ"],
+      "category": "SURVIVAL"
+    },
+    {
+      "id": "royal_fumble",
+      "name": "Royal Fumble",
+      "aliases": ["ROYAL FUMBLE", "КОРОЛЕВСКАЯ ЗАВАРУШКА"],
+      "category": "FINAL"
+    },
+    {
+      "id": "see_saw",
+      "name": "See Saw",
+      "aliases": ["SEE SAW", "SEE-SAW", "НЕДЕТСКИЕ КАЧЕЛИ"],
+      "category": "COURSE"
+    },
+    {
+      "id": "tail_tag",
+      "name": "Tail Tag",
+      "aliases": ["TAIL TAG", "ХВОСТ ПИСТОЛЕТОМ"],
+      "category": "HUNT"
+    },
+    {
+      "id": "the_whirlygig",
+      "name": "The Whirlygig",
+      "aliases": ["THE WHIRLYGIG", "WHIRLYGIG", "ВЕРТУШКА"],
+      "category": "COURSE"
+    },
+    {
+      "id": "tip_toe",
+      "name": "Tip Toe",
+      "aliases": ["TIP TOE", "TIP-TOE", "НА ГРАНИ"],
+      "category": "COURSE"
+    },
+    {
+      "id": "fall_ball",
+      "name": "Fall Ball",
+      "aliases": ["FALL BALL"],
+      "category": "FINAL"
+    },
+{
+  "id": "jinxed",
+  "name": "Jinxed",
+  "aliases": ["JINXED"],
+  "category": "FINAL"
+},
+    {
+      "id": "hoopsie_legends",
+      "name": "Hoopsie Legends",
+      "aliases": ["HOOPSIE LEGENDS", "ЛЕГЕНДА ЦИРКА"],
+      "category": "POINTS"
+    },
+    {
+      "id": "knight_fever",
+      "name": "Knight Fever",
+      "aliases": ["KNIGHT FEVER", "РЫЦАРСКИЕ СКАЧКИ"],
+      "category": "COURSE"
+    },
+    {
+      "id": "wall_guys",
+      "name": "Wall Guys",
+      "aliases": ["WALL GUYS", "ПАРКУРЩИКИ"],
+      "category": "COURSE"
+    },
+    {
+      "id": "roll_off",
+      "name": "Roll Off",
+      "aliases": ["ROLL OFF"],
+      "category": "FINAL"
+    },
+    {
+      "id": "ski_fall",
+      "name": "Ski Fall",
+      "aliases": ["SKI FALL", "ЛЫЖЕПАД"],
+      "category": "POINTS"
+    },
+    {
+      "id": "snowball_survival",
+      "name": "Snowball Survival",
+      "aliases": ["SNOWBALL SURVIVAL", "СНЕЖНАЯ СХВАТКА"],
+      "category": "SURVIVAL"
+    },
+    {
+      "id": "thin_ice",
+      "name": "Thin Ice",
+      "aliases": ["THIN ICE", "ТОНКИЙ ЛЁД", "ТОНКИЙ ЛЕД"],
+      "category": "FINAL"
+    },
+    {
+      "id": "tundra_run",
+      "name": "Tundra Run",
+      "aliases": ["TUNDRA RUN", "МЫ ПОЕДЕМ МЫ ПОМЧИМСЯ"],
+      "category": "COURSE"
+    },
+    {
+      "id": "big_shots",
+      "name": "Big Shots",
+      "aliases": ["BIG SHOTS", "ТЯЖЁЛАЯ АРТИЛЛЕРИЯ"],
+      "category": "SURVIVAL"
+    },
+    {
+      "id": "button_bashers",
+      "name": "Button Bashers",
+      "aliases": ["BUTTON BASHERS"],
+      "category": "POINTS"
+    },
+    {
+      "id": "hoverboard_heroes",
+      "name": "Hoverboard Heroes",
+      "aliases": ["HOVERBOARD HEROES", "ГЕРОИ ХОВЕРБОРДА"],
+      "category": "SURVIVAL"
+    },
+    {
+      "id": "roll_on",
+      "name": "Roll On",
+      "aliases": ["ROLL ON"],
+      "category": "COURSE"
+    },
+    {
+      "id": "short_circuit",
+      "name": "Short Circuit",
+      "aliases": ["SHORT CIRCUIT"],
+      "category": "COURSE"
+    },
+    {
+      "id": "the_slimescraper",
+      "name": "The Slimescraper",
+      "aliases": ["THE SLIMESCRAPER", "SLIMESCRAPER"],
+      "category": "COURSE"
+    },
+    {
+      "id": "bubble_trouble",
+      "name": "Bubble Trouble",
+      "aliases": ["BUBBLE TROUBLE", "ОХОТА НА ПУЗЫРИ"],
+      "category": "POINTS"
+    },
+    {
+      "id": "lily_leapers",
+      "name": "Lily Leapers",
+      "aliases": ["LILY LEAPERS", "КУВШИНКИ ПРУЖИНКИ"],
+      "category": "COURSE"
+    },
+    {
+      "id": "lost_temple",
+      "name": "Lost Temple",
+      "aliases": ["LOST TEMPLE", "ЗАТЕРЯННЫЙ ХРАМ"],
+      "category": "FINAL"
+    },
+    {
+      "id": "pegwin_pool_party",
+      "name": "Pegwin Pool Party",
+      "aliases": ["PEGWIN POOL PARTY", "ВЕЧЕРИНКА У БАССЕЙНА С ПИНГВИНАМИ"],
+      "category": "HUNT"
+    },
+    {
+      "id": "stompin_ground",
+      "name": "Stompin' Ground",
+      "aliases": ["STOMPIN GROUND", "STOMPIN' GROUND"],
+      "category": "SURVIVAL"
+    },
+    {
+      "id": "sum_fruit",
+      "name": "Sum Fruit",
+      "aliases": ["SUM FRUIT"],
+      "category": "LOGIC"
+    },
+    {
+      "id": "treetop_tumble",
+      "name": "Treetop Tumble",
+      "aliases": ["TREETOP TUMBLE", "СКОЛЬЗКИЕ ЛИАНЫ"],
+      "category": "COURSE"
+    },
+    {
+      "id": "airtime",
+      "name": "Airtime",
+      "aliases": ["AIRTIME"],
+      "category": "POINTS"
+    },
+    {
+      "id": "full_tilt",
+      "name": "Full Tilt",
+      "aliases": ["FULL TILT"],
+      "category": "COURSE"
+    },
+    {
+      "id": "leading_light",
+      "name": "Leading Light",
+      "aliases": ["LEADING LIGHT"],
+      "category": "POINTS"
+    },
+    {
+      "id": "party_promenade",
+      "name": "Party Promenade",
+      "aliases": ["PARTY PROMENADE"],
+      "category": "COURSE"
+    },
+    {
+      "id": "pipe_dream",
+      "name": "Pipe Dream",
+      "aliases": ["PIPE DREAM"],
+      "category": "COURSE"
+    },
+    {
+      "id": "blast_ball",
+      "name": "Blast Ball",
+      "aliases": ["BLAST BALL"],
+      "category": "FINAL"
+    },
+    {
+      "id": "bounce_party",
+      "name": "Bounce Party",
+      "aliases": ["BOUNCE PARTY"],
+      "category": "POINTS"
+    },
+    {
+      "id": "hex_a_ring",
+      "name": "Hex-A-Ring",
+      "aliases": ["HEX A RING", "HEX-A-RING"],
+      "category": "FINAL"
+    },
+    {
+      "id": "speed_circuit",
+      "name": "Speed Circuit",
+      "aliases": ["SPEED CIRCUIT"],
+      "category": "COURSE"
+    },
+    {
+      "id": "the_swiveller",
+      "name": "The Swiveller",
+      "aliases": ["THE SWIVELLER", "SWIVELLER"],
+      "category": "SURVIVAL"
+    },
+    {
+      "id": "track_attack",
+      "name": "Track Attack",
+      "aliases": ["TRACK ATTACK"],
+      "category": "COURSE"
+    },
+    {
+      "id": "volleyfall",
+      "name": "Volleyfall",
+      "aliases": ["VOLLEYFALL"],
+      "category": "POINTS"
+    },
+    {
+      "id": "cosmic_highway",
+      "name": "Cosmic Highway",
+      "aliases": ["COSMIC HIGHWAY"],
+      "category": "COURSE"
+    },
+    {
+      "id": "frantic_factory",
+      "name": "Frantic Factory",
+      "aliases": ["FRANTIC FACTORY"],
+      "category": "POINTS"
+    },
+    {
+      "id": "hex_a_terrestrial",
+      "name": "Hex-A-Terrestrial",
+      "aliases": ["HEX A TERRESTRIAL", "HEX-A-TERRESTRIAL"],
+      "category": "FINAL"
+    },
+    {
+      "id": "hyperdrive_heroes",
+      "name": "Hyperdrive Heroes",
+      "aliases": ["HYPERDRIVE HEROES"],
+      "category": "SURVIVAL"
+    },
+    {
+      "id": "space_race",
+      "name": "Space Race",
+      "aliases": ["SPACE RACE"],
+      "category": "COURSE"
+    },
+    {
+      "id": "starchart",
+      "name": "Starchart",
+      "aliases": ["STARCHART", "STAR CHART"],
+      "category": "LOGIC"
+    },
+    {
+      "id": "blastlantis",
+      "name": "Blastlantis",
+      "aliases": ["BLASTLANTIS"],
+      "category": "SURVIVAL"
+    },
+    {
+      "id": "hoop_chute",
+      "name": "Hoop Chute",
+      "aliases": ["HOOP CHUTE"],
+      "category": "POINTS"
+    },
+    {
+      "id": "kraken_slam",
+      "name": "Kraken Slam",
+      "aliases": ["KRAKEN SLAM"],
+      "category": "FINAL"
+    },
+    {
+      "id": "puzzle_path",
+      "name": "Puzzle Path",
+      "aliases": ["PUZZLE PATH"],
+      "category": "LOGIC"
+    },
+    {
+      "id": "speed_slider",
+      "name": "Speed Slider",
+      "aliases": ["SPEED SLIDER"],
+      "category": "COURSE"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "status": "unknown",
+  "state_candidate": "unknown",
+  "state_details": {
+    "reason": "game_not_foreground",
+    "action": "ignore"
+  },
+  "map": {
+    "status": "not_checked",
+    "map_id": null,
+    "map_name": null,
+    "category": null,
+    "match_score": 0.0,
+    "matched_alias": null
+  },
+  "map_id": null,
+  "map_name": null,
+  "category": null,
+  "match_score": 0.0,
+  "countdown": null,
+  "screen": {
+    "width": 0,
+    "height": 0
+  },
+  "ocr": {
+    "map_text": "",
+    "map_confidence": 0.0,
+    "center_text": "",
+    "center_confidence": 0.0,
+    "bottom_text": "",
+    "bottom_confidence": 0.0,
+    "queue_text": "",
+    "queue_confidence": 0.0
+  },
+  "updated_at": 1795967536.743103,
+  "updated_at_iso": "2026-11-29T15:52:16.743103+00:00",
+  "pid": null,
+  "process": "FallGuysVisionAI",
+  "game_pid": null,
+  "foreground_process": "windowsterminal.exe"
+}
