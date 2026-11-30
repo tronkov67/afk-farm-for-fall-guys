@@ -1,23 +1,33 @@
-﻿.venv/
-venv/
-env/
+# Python
 __pycache__/
 *.py[cod]
+*.pyo
 *.bak
 *.log
 
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
 
+# IDE
 .idea/
 .vscode/
+
+# OS
 .DS_Store
 Thumbs.db
 
+# Runtime state
 state/*
 !state/.gitkeep
 
+# Temporary files
 screenshots/
 captures/
 temp/
